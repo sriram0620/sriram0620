@@ -1,9 +1,7 @@
 <div align="center">
 
-# **Surya Sri Rama Murthy** 
+# **Surya** 
 ### Full-Stack Developer | Problem Solver | Innovation Enthusiast
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/surya-sri-rama-murthy/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail)](mailto:Rsuryasriramamurthy2003@gmail.com) [![Phone](https://img.shields.io/badge/+91_9494351565-25D366?style=flat&logo=whatsapp)](tel:+919494351565)
 
 </div>
 
